@@ -1,2 +1,23 @@
 # GeodomShop
-GeodomShop Windows releases and update metadata. Binary distribution only.
+
+GeodomShop 是面向 AGV 现场工程师的 Windows 地图编辑与调试工具。支持多车多图项目、站点和路线编辑、车载同步、版本对比与诊断。
+
+本仓库只提供正式版下载、更新说明、校验值和软件更新清单。程序源码不在此仓库中。
+
+## 下载与安装
+
+打开 [最新正式版](https://github.com/lovely-xin/GeodomShop/releases/latest)，在 Assets 中选择 Windows x64 文件。
+
+- **安装版**的文件名含 `Setup`。安装向导默认创建桌面快捷方式，可在安装时取消。安装完成后也可以从开始菜单启动。
+- **便携版**为同版本的独立可执行文件，文件名不含 `Setup`。下载到新目录，核对校验值后直接运行。
+- 两个版本都包含应用所需的 .NET 运行时。升级前请保存项目并退出旧版本。无需删除已有的项目和用户目录。
+
+## 检查更新
+
+在软件的“帮助”菜单选择“检查更新”。更新源留空时，支持此功能的版本会读取 [正式版更新清单](https://github.com/lovely-xin/GeodomShop/releases/latest/download/release-manifest.json)。使用内网更新源的用户可保留原配置。
+
+下载前请核对软件版本、文件名和包类型。使用“下载并校验”可在下载完成时校验 SHA-256。通过浏览器下载时，可使用同一版本的 `SHA256SUMS.txt` 核对文件。校验失败请勿运行。
+
+## 使用提示
+
+本机版本记录只反映当时的传输结果。修改或下发地图前，请核对现场、楼层、车辆和 2D/3D 配置。通行检查用于辅助定位可能存在的障碍和间隙风险，实际作业前仍需现场复核。
